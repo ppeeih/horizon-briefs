@@ -5,3 +5,4 @@
 - **阅读日报（历史列表）**：https://ppeeih.github.io/muse-daily/archive.html
 - **最新一期**：https://ppeeih.github.io/muse-daily/
 - **RSS 订阅**：https://ppeeih.github.io/muse-daily/daily.xml
+
