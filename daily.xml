@@ -21,7 +21,7 @@
 
 
 
-<nav style="margin:24px 0;padding:18px 20px;border:1px solid #e0d3b8;border-radius:14px;background:#fbf7ec">
+<nav style="margin:24px 0;padding:18px 20px;border:1px solid #e0d3b8;border-radius:14px;background:#fdfaf3">
 <div style="font-size:13px;font-weight:700;letter-spacing:3px;color:#756a58;margin:0 0 6px">资讯列表</div>
 <div style="margin:14px 0 4px;font-size:15px;font-weight:700"><a href="#sec-1">科技新闻</a></div><ol>
 <li style="margin:0 0 8px;line-height:1.6"><a style="color:#4a4234;text-decoration:none" href="#item-1"><span>Google 披露 Gemini 4 代码被盗，是否涉及模型权重仍未说明</span><span style="font-size:12.5px;font-weight:700;color:#a8430f;background:#f7e8d5;border-radius:999px;padding:1px 9px;white-space:nowrap">8🔥/10</span></a></li>
