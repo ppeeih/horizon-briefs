@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse日报｜历史日报</title>
 <style>
-/* Muse日报版式模板 v2（2026-12-31）
-   暖纸底、克制强调色、手机竖屏优先；日报页与 archive 共用。
+/* Muse日报版式模板 v3（2026-12-31 护眼配色）
+   米黄纸面底、深棕灰正文（对比度约 9.7:1）、克制强调色、手机竖屏优先；日报页与 archive 共用。
    每天生成 HTML 时把本文件内容整段放进 <style>，结构类名见 SPEC.md「版式模板」。
    RSS 正文不能依赖 <style>，由 apply_style.py 把关键类转成内联样式。 */
 :root{
-  --bg:#faf8f4; --card:#ffffff; --ink:#26241f; --muted:#8a8578;
-  --line:#e9e2d4; --accent:#c2410c; --accent-soft:#fdf0e7;
-  --analysis-bg:#f3f6ee; --analysis-bar:#7d9b5e; --analysis-ink:#4c6636;
-  --discuss-bg:#eef2f8; --discuss-bar:#6b87ad; --discuss-ink:#42597a;
-  --mark:#fff0a6; --heat-bg:#fdf0e7; --heat-ink:#c2410c;
+  --bg:#f4ecdb; --card:#fbf7ec; --ink:#40392e; --muted:#756a58;
+  --line:#e0d3b8; --accent:#a8511f; --accent-soft:#f7e8d5;
+  --analysis-bg:#eef0dd; --analysis-bar:#8a9a6b; --analysis-ink:#55663e;
+  --discuss-bg:#e6e9e2; --discuss-bar:#7d8fa3; --discuss-ink:#4d5f73;
+  --mark:#f7e29a; --heat-bg:#f7e8d5; --heat-ink:#a8430f;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -30,11 +30,11 @@ main{max-width:700px;margin:0 auto;padding:36px 22px 72px}
 .back a:hover{color:var(--accent)}
 h1{font-size:30px;line-height:1.35;font-weight:800;letter-spacing:.5px;margin:0 0 20px}
 .lead-label{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:3px;color:var(--accent)}
-.lead{margin:0 0 8px;font-size:17px;color:#3d3a33}
+.lead{margin:0 0 8px;font-size:17px;color:#4a4234}
 
 /* 资讯列表 */
 .toc{margin:30px 0 8px;padding:20px 20px 12px;background:var(--card);
-  border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 14px rgba(90,75,50,.06)}
+  border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 14px rgba(110,90,55,.08)}
 .toc-title{font-size:13px;font-weight:700;letter-spacing:3px;color:var(--muted);margin:0 0 6px}
 .toc-sec{margin:16px 0 4px;font-size:15px;font-weight:700}
 .toc-sec a{color:var(--ink);text-decoration:none}
@@ -44,7 +44,7 @@ h1{font-size:30px;line-height:1.35;font-weight:800;letter-spacing:.5px;margin:0 
 .toc li{border-top:1px dashed var(--line)}
 .toc li:first-child{border-top:none}
 .toc li a{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
-  padding:10px 2px;color:#3d3a33;text-decoration:none;font-size:15.5px;line-height:1.55}
+  padding:10px 2px;color:#4a4234;text-decoration:none;font-size:15.5px;line-height:1.55}
 .toc li a:active,.toc li a:hover{color:var(--accent)}
 .heat{flex:none;font-size:12.5px;font-weight:700;color:var(--heat-ink);
   background:var(--heat-bg);border-radius:999px;padding:1px 9px;white-space:nowrap}
@@ -57,7 +57,7 @@ h3{font-size:19px;line-height:1.5;font-weight:750;margin:38px 0 12px;
 h2+h3{border-top:none;padding-top:8px;margin-top:14px}
 h3 .heat{font-size:13px;vertical-align:2px;margin-left:6px}
 p{margin:0 0 16px}
-a{color:#0b5cad;text-decoration:none;word-break:break-all}
+a{color:#315f7d;text-decoration:none;word-break:break-all}
 a:hover{text-decoration:underline}
 mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px}
 figure{margin:20px 0}
@@ -86,7 +86,7 @@ em{color:var(--muted)}
 .archive-list li{margin-bottom:14px}
 .archive-list a{display:block;background:var(--card);border:1px solid var(--line);
   border-radius:16px;padding:20px 22px;color:var(--ink);text-decoration:none;
-  font-size:18px;font-weight:700;box-shadow:0 2px 14px rgba(90,75,50,.05);
+  font-size:18px;font-weight:700;box-shadow:0 2px 14px rgba(110,90,55,.07);
   transition:border-color .15s,transform .15s}
 .archive-list a:hover,.archive-list a:active{border-color:var(--accent);transform:translateY(-1px)}
 .archive-list span{display:block;color:var(--muted);font-size:14px;font-weight:400;margin-top:7px}
@@ -99,14 +99,14 @@ em{color:var(--muted)}
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --bg:#1b1a17; --card:#24221e; --ink:#e8e4da; --muted:#9a958a;
-    --line:#38352e; --accent:#fb923c; --accent-soft:#3a2a1c;
-    --analysis-bg:#232b1e; --analysis-bar:#8fae6d; --analysis-ink:#b5cf97;
-    --discuss-bg:#1f2735; --discuss-bar:#7d9cc4; --discuss-ink:#a9c2e2;
-    --mark:#6b5d1e; --heat-bg:#3a2a1c; --heat-ink:#fb923c;
+    --bg:#211d16; --card:#2a251c; --ink:#d8cdb4; --muted:#a99e86;
+    --line:#40382a; --accent:#e08a4c; --accent-soft:#3d2f1f;
+    --analysis-bg:#2a2f20; --analysis-bar:#93a573; --analysis-ink:#bcc9a0;
+    --discuss-bg:#272d2a; --discuss-bar:#8ba3b8; --discuss-ink:#b3c4d4;
+    --mark:#6e5f24; --heat-bg:#3d2f1f; --heat-ink:#e8a06a;
   }
-  .lead,.toc li a{color:#d8d3c6}
-  a{color:#7ab5e8}
+  .lead,.toc li a{color:#cfc3a8}
+  a{color:#93b8d4}
   .source a{color:var(--muted)}
 }
 
