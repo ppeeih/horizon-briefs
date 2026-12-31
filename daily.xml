@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>每日情报</title>
-<link>https://ppeeih.github.io/horizon-briefs/</link>
+<link>https://ppeeih.github.io/muse-daily/</link>
 <description>科技、技术长文、财经、AI 创作与世界观察的每日精选</description>
 <language>zh-CN</language>
-<atom:link href="https://ppeeih.github.io/horizon-briefs/daily.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://ppeeih.github.io/muse-daily/daily.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>每日情报｜2026.12.31</title>
-<link>https://ppeeih.github.io/horizon-briefs/2026-12-31.html</link>
-<guid isPermaLink="true">https://ppeeih.github.io/horizon-briefs/2026-12-31.html</guid>
+<link>https://ppeeih.github.io/muse-daily/2026-12-31.html</link>
+<guid isPermaLink="true">https://ppeeih.github.io/muse-daily/2026-12-31.html</guid>
 <pubDate>Thu, 31 Dec 2026 10:00:00 +0800</pubDate>
 <description>2026 年最后一天：AI 竞争从模型蔓延到芯片、制造与管制，创作工作流继续补齐。</description>
 <content:encoded><![CDATA[<main>
